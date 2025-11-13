@@ -1,16 +1,36 @@
-## Hi there 👋
+# 👋 Hi, I’m Hundera Awoke
 
-<!--
-**hunderaweke/hunderaweke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🧠 Backend Engineer | API & Automation Developer | Golang Enthusiast
 
-Here are some ideas to get you started:
+I design and build **robust, scalable backend systems** with a focus on **API design, system automation, and clean architecture**.
+My work revolves around turning complex backend problems into simple, reliable, and production-ready services.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧰 Toolbelt
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,docker,postgres,redis,linux,github,git,nginx,bash,vscode" />
+</p>
+
+---
+
+## ⚙️ What I Do
+
+- 🧱 **Backend Development:** REST APIs, microservices, and event-driven systems
+- ⚙️ **Automation:** Background jobs, schedulers, and workflow orchestration
+- 🧩 **System Design:** Modular, clean architecture with CI/CD pipelines
+- ☁️ **Infrastructure:** Docker, PostgreSQL, Redis, and cloud deployment (AWS / VPS)
+
+---
+
+## 📈 GitHub Stats
+
+[![Hundera's GitHub stats](https://github-readme-stats.vercel.app/api?username=hunderaweke)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hunderaweke&layout=compact)]()
+---
+
+## 📫 Connect with Me
+
+- 🧑‍💻 [Portfolio Website](#) _(hunderaweke.github.io)_
+- ✉️ **[hunderaweke@gmail.com](mailto:hunderaweke@gmail.com)**
